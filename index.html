@@ -2,114 +2,112 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Portfólio - Carlos Henrique</title>
-
-    <!-- SEO básico -->
-    <meta name="description" content="Portfólio de Carlos Henrique - Desenvolvedor Front-End">
-    <meta name="keywords" content="Desenvolvimento Web, Front-End, HTML, CSS, JavaScript, Portfólio">
-    <meta name="author" content="Carlos Henrique">
-
-    <!-- Open Graph (para compartilhamento em redes sociais) -->
-    <meta property="og:title" content="Carlos Henrique - Desenvolvedor Front-End">
-    <meta property="og:description" content="Portfólio de Carlos Henrique. Veja meus projetos e entre em contato!">
-    <meta property="og:image" content="assets/img.webp"> <!-- Convertido para WebP -->
+    <title>Carlos Henrique Bresio · Portfólio</title>
+    <meta name="description" content="Portfólio de Carlos Henrique Bresio: apps Flutter, APIs em Python/FastAPI e agentes de IA para problemas reais da engenharia.">
+    <meta name="author" content="Carlos Henrique Bresio">
+    <meta property="og:title" content="Carlos Henrique Bresio · Portfólio">
+    <meta property="og:description" content="Apps Flutter, APIs em FastAPI e agentes de IA para problemas reais da engenharia.">
+    <meta property="og:image" content="https://ocarloshenriqueb.github.io/Meu-Portifolio/assets/timesheet.jpg">
     <meta property="og:url" content="https://ocarloshenriqueb.github.io/Meu-Portifolio/">
     <meta name="twitter:card" content="summary_large_image">
-
-    <!-- Otimização de carregamento de fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <!-- Carregamento otimizado do CSS -->
-    <link rel="preload" href="style.css" as="style" onload="this.rel='stylesheet'">
-
-    <!-- Cache para melhorar o desempenho -->
-    <meta http-equiv="Cache-Control" content="max-age=31536000, immutable">
-
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Cabeçalho -->
     <header class="header">
         <nav class="navbar">
             <a href="#sobre" class="navbar__link">Sobre</a>
-            <a href="about.html" class="navbar__link">Sobre Mim</a>
             <a href="#projetos" class="navbar__link">Projetos</a>
+            <a href="#stack" class="navbar__link">Tecnologias</a>
             <a href="#contato" class="navbar__link">Contato</a>
         </nav>
     </header>
 
-    <!-- Seção de Apresentação -->
     <main>
-        <section id="sobre" class="apresentacao">
-            <div class="apresentacao__conteudo">
-                <h1 class="apresentacao__conteudo__titulo">
-                    Eleve seu negócio digital a outro nível 
-                    <strong class="titulo-destaque">com um Front-end de qualidade!</strong>
-                </h1>
-                <p class="apresentacao__conteudo__texto">
-                    Olá! Sou <strong>Carlos Henrique</strong>, estudante de <strong>Engenharia de Software</strong>, apaixonado por <strong>tecnologia</strong> e desenvolvimento de soluções digitais.
+        <section id="sobre" class="hero">
+            <div class="hero__texto">
+                <p class="hero__tag">Documentation Analyst → Desenvolvedor</p>
+                <h1>Software para problemas <span class="destaque">que vejo de perto</span></h1>
+                <p>
+                    Sou <strong>Carlos Henrique Bresio</strong>, trabalho com documentação técnica na área de
+                    <strong>automação industrial</strong> e estudo <strong>Engenharia de Software</strong>.
+                    Construo apps com <strong>Flutter</strong>, APIs com <strong>Python/FastAPI</strong> e
+                    experimento com <strong>agentes de IA</strong>, sempre a partir de dores reais da engenharia.
                 </p>
-                <div class="apresentacao__links">
-                    <a class="apresentacao__links__link" href="https://github.com/oCarlosHenriqueB" target="_blank">
-                        <img src="assets/github.webp" alt="GitHub" width="30" height="30">
-                        GitHub
-                    </a>
-                    
-                    <a class="apresentacao__links__link" href="https://www.linkedin.com/in/oCarlosHenriqueB" target="_blank">
-                        <img src="assets/linkedin.webp" alt="LinkedIn" width="30" height="30">
-                        LinkedIn
-                    </a>
-                    
-                    <a class="apresentacao__links__link" href="https://www.instagram.com/ocarlos_henriqueb/" target="_blank">
-                        <img src="assets/instagram.webp" alt="Instagram" width="30" height="30">
-                        Instagram
-                    </a>
+                <div class="botoes">
+                    <a class="botao" href="#projetos">Ver projetos</a>
+                    <a class="botao botao--claro" href="https://github.com/oCarlosHenriqueB" target="_blank" rel="noopener">GitHub</a>
+                    <a class="botao botao--claro" href="https://www.linkedin.com/in/carlos-henrique-bresio-8a7057191/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
-            <figure class="apresentacao__imagem">
-                <img src="assets/img.webp" alt="Foto de Carlos Henrique" width="300" height="300">
-                <figcaption>Carlos Henrique - Desenvolvedor Front-end</figcaption>
+            <figure class="hero__foto">
+                <img src="assets/img.webp" alt="Foto de Carlos Henrique Bresio" width="260" height="260">
             </figure>
         </section>
 
-        <!-- Seção de Projetos -->
-        <section id="projetos">
-            <h2>Meus Projetos</h2>
-            <div class="projetos__container">
-                <div class="projeto">
-                    <h3>Projeto 1</h3>
-                    <p>Um site responsivo desenvolvido com HTML, CSS e JavaScript.</p>
-                    <a href="https://github.com/seu-usuario/projeto1" target="_blank">Ver Projeto</a>
+        <section id="projetos" class="secao">
+            <h2>Projetos</h2>
+
+            <article class="projeto projeto--destaque">
+                <img src="assets/timesheet.jpg" alt="Tela de acompanhamento da equipe do Timesheet (dados fictícios)" loading="lazy">
+                <div class="projeto__corpo">
+                    <span class="selo">Em teste com usuários reais</span>
+                    <h3>Timesheet · controle de horas da equipe de engenharia</h3>
+                    <p>
+                        Apontamento de horas por projeto com aprovação do gestor, alertas de orçamento e prazo,
+                        workload da equipe, relatórios com exportação CSV e avisos diários por e-mail.
+                        32 versões em um mês, guiadas pelo retorno de quem usa.
+                    </p>
+                    <ul class="tags">
+                        <li>Flutter Web</li><li>FastAPI</li><li>PostgreSQL</li><li>GitHub Actions</li><li>Render</li><li>150+ testes</li>
+                    </ul>
+                    <a class="botao" href="https://github.com/oCarlosHenriqueB/timesheet-showcase" target="_blank" rel="noopener">Ver telas e arquitetura</a>
                 </div>
-                <div class="projeto">
-                    <h3>Projeto 2</h3>
-                    <p>Aplicação web para controle de tarefas utilizando React.js.</p>
-                    <a href="https://github.com/seu-usuario/projeto2" target="_blank">Ver Projeto</a>
-                </div>
-                <div class="projeto">
-                    <h3>Projeto 3</h3>
-                    <p>Landing page criada para um cliente utilizando animações em CSS.</p>
-                    <a href="https://github.com/seu-usuario/projeto3" target="_blank">Ver Projeto</a>
-                </div>
+            </article>
+
+            <div class="grade">
+                <article class="projeto">
+                    <div class="projeto__icone" aria-hidden="true">🧠</div>
+                    <h3>Second Brain Agent</h3>
+                    <p>Agente de IA que transforma textos em resumos e flashcards em Markdown, rodando local (Ollama) ou com a API do Claude. Arquitetura em camadas e testes.</p>
+                    <ul class="tags"><li>Python</li><li>Ollama</li><li>Claude API</li></ul>
+                    <a class="botao" href="https://github.com/oCarlosHenriqueB/second-brain-agent" target="_blank" rel="noopener">Ver código</a>
+                </article>
+                <article class="projeto">
+                    <div class="projeto__icone" aria-hidden="true">🏥</div>
+                    <h3>Orbis</h3>
+                    <p>App mobile de ordens de serviço para engenharia clínica hospitalar: equipamentos por setor, manutenções preventivas e corretivas e histórico técnico.</p>
+                    <ul class="tags"><li>Flutter</li><li>BLoC</li><li>go_router</li></ul>
+                    <a class="botao" href="https://github.com/oCarlosHenriqueB/orbis-os" target="_blank" rel="noopener">Ver código</a>
+                </article>
             </div>
         </section>
-        
+
+        <section id="stack" class="secao">
+            <h2>Tecnologias</h2>
+            <div class="grade grade--stack">
+                <div><h3>Front-end e mobile</h3><p>Flutter · Dart · HTML · CSS · JavaScript</p></div>
+                <div><h3>Back-end e dados</h3><p>Python · FastAPI · PostgreSQL · SQLite</p></div>
+                <div><h3>DevOps e IA</h3><p>Git · GitHub Actions · Render · Claude API · Ollama</p></div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao contato">
+            <h2>Contato</h2>
+            <p>Quer conversar sobre um projeto ou uma vaga? Me chame no LinkedIn ou por e-mail.</p>
+            <div class="botoes">
+                <a class="botao" href="https://www.linkedin.com/in/carlos-henrique-bresio-8a7057191/" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="botao botao--claro" href="mailto:ocarloshenriqueb@gmail.com">E-mail</a>
+                <a class="botao botao--claro" href="https://github.com/oCarlosHenriqueB" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </section>
     </main>
 
-    <!-- Rodapé -->
     <footer class="footer">
-        <p>&copy; 2025 Carlos Henrique. Todos os direitos reservados.</p>
-        <p>Desenvolvido com <span>❤</span> por Carlos Henrique.</p>
-        <div class="footer__redes">
-            <a href="https://github.com/oCarlosHenriqueB" target="_blank"><img src="assets/github.webp" alt="GitHub" width="30" height="30"></a>
-            <a href="https://www.linkedin.com/in/oCarlosHenriqueB" target="_blank"><img src="assets/linkedin.webp" alt="LinkedIn" width="30" height="30"></a>
-            <a href="https://www.instagram.com/ocarlos_henriqueb/" target="_blank"><img src="assets/instagram.webp" alt="Instagram" width="30" height="30"></a>
-        </div>
+        <p>&copy; 2026 Carlos Henrique Bresio</p>
     </footer>
-
 </body>
 </html>
